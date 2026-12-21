@@ -14,24 +14,23 @@ This project uses Deep Learning and Transfer Learning to classify dog images int
 
 The full dataset is not included in this repository.
 
-## Member 1 – Rogina
-**Dataset, Preprocessing, Baselines & MobileNetV2**
-
-My contributions:
-- Dataset exploration and visualization.
-- Train, validation, and test splitting.
-- Image resizing, normalization, and augmentation.
-- OpenCV Gaussian Blur preprocessing.
-- MLP baseline implementation.
-- Custom CNN baseline implementation.
-- MobileNetV2 feature extraction and fine-tuning.
-- Model evaluation and comparison.
-- Confusion matrix and training visualizations.
+## Team Contributions
+- Rogina: Dataset, Preprocessing (including OpenCV Gaussian Blur), Baselines (MLP & Custom CNN), MobileNetV2
+- Reuna: InceptionV3, Model Comparison (Model_Comparison.ipynb)
+- Karen: EfficientNetB0
+- Mariam: DenseNet121, FastAPI backend
+- Margaret: VGG16
+- George: ResNet50
 
 ## Models
 - MLP
 - Custom CNN
 - MobileNetV2
+- InceptionV3
+- EfficientNetB0
+- DenseNet121
+- VGG16
+- ResNet50
 
 ## Tools and Technologies
 - Python
@@ -43,15 +42,15 @@ My contributions:
 - Matplotlib
 - Scikit-learn
 
-## Project Structure
-```text
+Project Structure
 Stanford-Dogs-Classification/
 ├── Dog_Breed_Member1.ipynb
-├── README.md
-├── results/
+├── InceptionV3.ipynb
+├── Member6_VGG16/
 ├── models/
-└── docs/
-```
+├── results/
+├── requirements.txt
+└── README.md
 
 ## How to Run
 1. Open the notebook using Google Colab.
