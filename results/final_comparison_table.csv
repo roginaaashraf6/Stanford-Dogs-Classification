@@ -1,0 +1,9 @@
+model,type,accuracy,top5_accuracy,precision,recall,f1,parameters,size_mb,train_time_min,inference_ms
+InceptionV3,Pretrained,0.8831,0.9887,0.8905,0.8797,0.8811,22048664.0,88.1947,30.4,6.63
+EfficientNetB0,Pretrained,0.8422,,0.8449,0.8422,0.84,4208411.0,16.8336,68.3382,183.9105
+DenseNet121,Pretrained,0.7943,,0.8009,0.7907,0.7892,,,,
+MobileNetV2,Pretrained,0.7567,,0.76,0.75,0.75,2377592.0,9.5104,,
+ResNet50,Pretrained,0.6809,0.9313,0.7182,0.675,0.677,23833592.0,95.3344,83.5,6.63
+VGG16,Pretrained,0.6595,,0.67,0.65,0.65,,,,
+Custom CNN,Baseline,0.0755,,,,,,,,
+MLP,Baseline,0.0434,,,,,,,,
