@@ -22,6 +22,18 @@ The full dataset is not included in this repository.
 - Margaret: VGG16
 - George: ResNet50
 
+  ## Model Comparison (Shared Test Split: 3,087 images)
+| Model | Type | Accuracy | Macro F1 | Parameters |
+
+| InceptionV3 | Pretrained | 0.8831 | 0.8811 | 22,048,664 |
+| EfficientNetB0 | Pretrained | 0.8422 | 0.8400 | 4,208,411 |
+| DenseNet121 | Pretrained | 0.7771 | 0.7758 | - |
+| MobileNetV2 | Pretrained | 0.7567 | 0.7500 | 2,377,592 |
+| ResNet50 | Pretrained | 0.6809 | 0.6770 | 23,833,592 |
+| VGG16 | Pretrained | 0.6595 | 0.6500 | - |
+| Custom CNN | Baseline | 0.0755 | - | - |
+| MLP | Baseline | 0.0434 | - | - |
+
 ## Models
 - MLP
 - Custom CNN
