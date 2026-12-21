@@ -1,0 +1,22 @@
+{
+    "model_name": "EfficientNetB0",
+    "dataset": "Stanford Dogs",
+    "num_classes": 120,
+    "image_size": 224,
+    "training_method": [
+        "Feature Extraction",
+        "Fine-Tuning"
+    ],
+    "feature_extraction_time_seconds": 3836.626508951187,
+    "fine_tuning_time_seconds": 263.6674256324768,
+    "total_training_time_seconds": 4100.293934583664,
+    "accuracy": 0.8422416585681892,
+    "precision": 0.8449060689950972,
+    "recall": 0.8422416585681892,
+    "f1_score": 0.8399962810533976,
+    "model_size_mb": 29.40207862854004,
+    "total_parameters": 4208411,
+    "trainable_parameters": 1639640,
+    "inference_time_seconds": 567.7318120002747,
+    "inference_time_per_image": 0.18391053190809026
+}
